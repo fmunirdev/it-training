@@ -1,8 +1,8 @@
 services:
   web:
-    build: .
+    image: fmunirdev/flask-app
     ports:
-      - "8080:5000"
+      - "5000:5000"
     environment:
       MYSQL_HOST: db
       MYSQL_PORT: 3306
