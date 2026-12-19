@@ -2,9 +2,11 @@ pipeline {
     agent any
 
     stages {
-        stage("Hello") {
+
+        stage("Test") {
             steps {
-                echo "Hello, Flask App VSCODE!"
+                sh "python3 -m pip install -r requirements-dev.txt"
+                sh "python3 -m pytest"
             }
         }
     }
