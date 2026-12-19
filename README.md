@@ -45,6 +45,15 @@ check.
    curl http://localhost:5000/db-check
    ```
 
+## Run unit tests
+
+Install the development dependencies and run pytest:
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
 ## Run on an EC2 instance
 
 These steps use Amazon Linux 2023. Commands for Ubuntu are noted where they
