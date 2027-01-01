@@ -81,4 +81,4 @@ spec:
     - name: http
       port: 5000
       targetPort: http
-      nodePort: 8080
+      nodePort: 30080
